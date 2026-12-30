@@ -1,4 +1,4 @@
-# C_Everywhere :stars:
+# C_Everywhere 🌟
 [![Patreon](http://img.shields.io/badge/news%20&%20rewards-patreon-ff4d42)](https://www.patreon.com/jaliborc)
 [![Paypal](http://img.shields.io/badge/donate-paypal-1d3fe5)](https://www.paypal.me/jaliborc)
 [![Discord](http://img.shields.io/badge/discuss-discord-5865F2)](https://bit.ly/discord-jaliborc)
@@ -6,7 +6,7 @@
 A JIT compiled emulation library that simplifies developing World of Wacraft addons which support multiple client versions. Code for latest expansion, run everywhere.
 
 ## Overview
-Since Blizzard started refactoring the game's API, but only on it's retail servers, supporting the multiple clients often results in a choice between duplicated or unneficient code (so much spaghetti :spaghetti:!), even when using version-dependent code compilers.
+Since Blizzard started refactoring the game's API, but only on it's retail servers, supporting the multiple clients often results in a choice between duplicated or unneficient code (so much spaghetti 🍝!), even when using version-dependent code compilers.
 
 Here is an implementation for printing link and quantity of the first 3 tracked currencies, running on both Dragonflight and Wrath of the Lich King:
 
@@ -52,7 +52,7 @@ As shown, when a namesapce `C.Some_Namespace` is requested, C_Everywhere returns
 .locate(api) | Returns the real namespace in which the API can be found. | string | table
 .hooksecurefunc(api, call) | Shorthand, equivalent to `hooksecurefunc(.locate(api), api, call)` | string, function | nil
 
-:bulb: If I missed implementing output packing into structured code for a function you require, please submit a pull request. It only takes a single line of code to implement in the source code. Here is `GetBackpackCurrencyInfo` implementation:
+💡 If I missed implementing output packing into structured code for a function you require, please submit a pull request. It only takes a single line of code to implement in the source code. Here is `GetBackpackCurrencyInfo` implementation:
 
 ```lua
 pack(C.CurrencyInfo, 'GetBackpackCurrencyInfo', 'name, quantity, iconFileID, currencyTypesID')
@@ -67,5 +67,5 @@ Here are examples of conversions that it currently does:
 - Change in input arguments, or input argument order.
 - Functions from Retail that do not have a direct equivalent everywhere, and should return a static value in those situations _(ex: bank is always type `0` in Classic)_.
 
-## :warning: Reminder!
-If you use this library, please list it as one of your dependencies in the CurseForge admin system. It's a big help! :+1:
+## ⚠️ Reminder!
+If you use this library, please list it as one of your dependencies in the CurseForge admin system. It's a big help! 👍
